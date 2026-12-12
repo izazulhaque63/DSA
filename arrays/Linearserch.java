@@ -1,4 +1,4 @@
-package Array;
+//package arrays;
 
 public class Linearserch {
     public static void main(String[] args) {

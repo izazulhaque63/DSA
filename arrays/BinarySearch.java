@@ -1,4 +1,4 @@
-package arrays;                  
+//package arrays;                  
 
 public class BinarySearch {
     public static int binarySearch(int[] number, int key) {
