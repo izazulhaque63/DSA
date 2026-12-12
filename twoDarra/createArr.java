@@ -3,8 +3,8 @@ package twoDarra;
 public class createArr {
   public static void main(String[] args) {
     int[][] arr = new int[3][3];
-    int n = arr.length;
-    int m = arr[0].length;
+    int n = 3;
+    int m = 3;
     for (int i = 0; i < n; i++) {
       for (int j = 0; j < m; j++) {
         arr[i][j] = i + j;
